@@ -1,0 +1,55 @@
+{
+  "cv_accuracy_mean": 0.9782461240310077,
+  "cv_accuracy_std": 0.0076550387596899215,
+  "cv_auc_mean": 0.9938072544685636,
+  "fold_accuracies": [
+    0.9689922480620154,
+    0.9844961240310077,
+    0.9844961240310077,
+    0.9844961240310077,
+    0.96875
+  ],
+  "confusion_matrix": [
+    [
+      406,
+      6
+    ],
+    [
+      8,
+      224
+    ]
+  ],
+  "n_real": 412,
+  "n_screen": 232,
+  "n_features": 26,
+  "feature_importances": {
+    "border_darkness": 0.3075464819865728,
+    "lap_std_of_local": 0.16726021639827515,
+    "lap_skewness": 0.0778579708785872,
+    "glare_bright_center_ratio": 0.06266725826238391,
+    "color_sat_mean": 0.058790118756188246,
+    "fft_high_freq_ratio": 0.044082082983933533,
+    "lap_variance": 0.04387456211535835,
+    "color_temp_indicator": 0.032760275473216374,
+    "glare_bright_pixel_ratio": 0.02765261431284837,
+    "lbp_uniformity": 0.026470695986805806,
+    "fft_peak_to_mean_hf": 0.024022525898058072,
+    "border_uniformity": 0.02302708900983788,
+    "glare_largest_bright_blob": 0.017071196214218008,
+    "border_gradient": 0.015080919958086731,
+    "color_dynamic_range": 0.014169801460364784,
+    "color_sat_std": 0.013793402576693294,
+    "color_hist_entropy": 0.011754660464437974,
+    "lbp_entropy": 0.006906709953446203,
+    "fft_mid_freq_ratio": 0.006103779513779489,
+    "lbp_mean": 0.004880111061378351,
+    "fft_spectral_kurtosis": 0.003940693140405485,
+    "glare_saturation_drop": 0.0038315201959558003,
+    "fft_spectral_entropy": 0.0036243871179457267,
+    "lap_center_edge_ratio": 0.001831203339088908,
+    "color_channel_corr_dev": 0.000612899640903393,
+    "lbp_std": 0.00038682330123036623
+  },
+  "feature_extraction_time_ms_per_image": 162.29005704014938,
+  "model_size_kb": 131.017578125
+}
